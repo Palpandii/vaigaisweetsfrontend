@@ -9,7 +9,7 @@ import { getBanners } from '@/services/productService';
 import { heroSlides } from '@/services/mockData';
 import { useLang } from '@/i18n/LanguageContext';
 
-const perks = [[Scale, 'Sold per 1 kg'], [MessageCircle, 'Order on WhatsApp or phone'], [MapPin, 'Pudukkottai']];
+const perks = [[Scale, 'Sold per 1 kg'], [MessageCircle, 'Order on WhatsApp or phone'], [MapPin, 'Ponnamaravathy, Pudukkottai']];
 const arrow = 'flex h-9 w-9 items-center justify-center rounded-full border border-gold text-gold-light transition hover:bg-gold hover:text-maroon-dark';
 
 export default function HeroCarousel() {

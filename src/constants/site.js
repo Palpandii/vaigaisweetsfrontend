@@ -1,7 +1,7 @@
 import { ROUTES } from './routes';
 
 export const SITE = {
-  name: 'Vaigai Snacks', tagline: 'Pudukkottai', slogan: 'Crisp, fresh snacks by the kilo...',
+  name: 'Vaigai Snacks', tagline: 'Ponnamaravathy, Pudukkottai', slogan: 'Crisp, fresh snacks by the kilo...',
   phone: '+91 98426 28457', phoneHref: 'tel:+919842628457',
   address: '860/A, JJ Nagar, Ponnamaravathy, Pudukkottai District, Tamil Nadu',
   instagram: 'https://www.instagram.com/vaigai_snacks',
