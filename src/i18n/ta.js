@@ -23,6 +23,7 @@ const TA = {
     "{name} home": "{name} முகப்புப் பக்கம்",
     "Pudukkottai": "புதுக்கோட்டை",
     "Ponnamaravathy, Pudukkottai": "பொன்னமராவதி, புதுக்கோட்டை",
+    "FSSAI Reg. No.": "FSSAI பதிவு எண்",
     "Crisp, fresh snacks by the kilo...": "மொறுமொறுப்பான, புத்தம் புதிய தின்பண்டங்கள், கிலோ அளவில்...",
     "Quick Links": "விரைவு இணைப்புகள்",
     "Contact Us": "எங்களைத் தொடர்பு கொள்ள",

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Instagram, MapPin, MessageCircle, Phone, ShieldCheck } from 'lucide-react';
+import { BadgeCheck, Instagram, MapPin, MessageCircle, Phone, ShieldCheck } from 'lucide-react';
 import Logo from './Logo';
 import { SITE } from '@/constants/site';
 import { useCategories } from '@/hooks/useCategories';
@@ -25,6 +25,7 @@ export default function Footer() {
           <ul className="space-y-3 text-sm text-white/80">
             <li className="flex gap-2"><Phone size={16} className="shrink-0 text-gold" /><a href={SITE.phoneHref} className="hover:text-gold-light">{SITE.phone}</a></li>
             <li className="flex gap-2"><MapPin size={16} className="mt-0.5 shrink-0 text-gold" />{SITE.address}</li>
+            <li className="flex gap-2"><BadgeCheck size={16} className="mt-0.5 shrink-0 text-gold" /><span>{t('FSSAI Reg. No.')}: <span className="font-semibold tracking-wide text-gold-light">{SITE.fssai}</span></span></li>
           </ul></div>
         <div><h3 className={head}>{t('Connect')}</h3>
           <div className="flex flex-wrap gap-3">
